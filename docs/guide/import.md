@@ -78,6 +78,7 @@ them:
 | `{date}` | The day the frame was taken, `2026-09-24` |
 | `{yyyy}` `{mm}` `{dd}` | The year, month and day on their own |
 | `{name}` | The camera's file name, without its extension |
+| `{num}` | The number at the end of the camera's file name, `0001` of `IMG_0001`; nothing for a name with no digits |
 | `{camera}` | The camera model, or "Unknown camera" |
 | `{seq}` | The frame's place in this import, `0001`, `0002`, … |
 | `{seq:N}` `{date:FMT}` | The count from `N`, and the day by `%Y`, `%y`, `%m`, and `%d` and the time by `%H`, `%M`, and `%S`, as an [export's Name](export.md#the-files-name) takes them |
@@ -89,7 +90,9 @@ source's subfolders as they are, and `{date}/{folder}` puts them
 under the day. In **Name**, its `/` becomes `_`. For a frame directly
 in **From**, `{folder}` is empty and takes a `-`, `_`, space, `.` or
 `/` beside it with it, so `{folder}-{name}` gives `IMG_0001.CR3`
-there. The extension is always kept, so a pattern like `{date}-{seq}`
+there. An empty `{num}` does the same, so `{date}-{num}` keeps the
+camera's number, `2026-09-24-0001.CR3`, and names a file with no
+digits `2026-09-24`. The extension is always kept, so a pattern like `{date}-{seq}`
 gives `2026-09-24-0001.CR3`.
 
 If a pattern has a typo, such as an unknown token, the preview says

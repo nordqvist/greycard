@@ -3,6 +3,14 @@
 What's new in each version, newest first. Each item links to the
 design note behind it.
 
+## 0.14.1
+
+### Import and export
+
+- `{num}` in an import's or an export's **Name** is the number at the end of the camera's file name, as
+  Lightroom's original number suffix: `{date}-{num}` names `IMG_0042.CR3` `2026-09-24-0042.CR3`
+  (issue 382, [§859](https://github.com/jessolmstead/greycard/blob/master/docs/notes/859-the-cameras-number-in-a-name.md)).
+
 ## 0.14.0, 2026-12-06
 
 The develop moves further onto the graphics card: the profiled denoise,

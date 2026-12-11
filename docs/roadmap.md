@@ -1846,9 +1846,8 @@ Keeping the project's pace one we can hold, after 0.14.0.
       20.04 on Wayland); how it was installed and started not yet
       known
 - [ ] A `{lens}` token and other EXIF fields in an export's and an
-      import's names, the camera's model alone, the last digits of
-      the camera's file name, and the file's date chosen over the
-      capture date (issue 382)
+      import's names, the camera's model alone, and the file's date
+      chosen over the capture date (issue 382)
 - [ ] A second pass over the roots once the launch's watch is up, and
       over a root back from a lost disk; a watch that fails to start
       retried, not only logged (after issue 398)

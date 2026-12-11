@@ -838,3 +838,4 @@ in its section; the roadmap and the changelog only point at it.
 - [§824. Date parts in an export's Name](notes/824-export-date-parts.md) (2026-12-06)
 - [§825. HEIC and HEIF through the system's decoder](notes/825-heic-and-heif-through-the-systems-decoder.md) (2026-12-06)
 - [§826. The generative remove on a Mac's unified memory](notes/826-the-generative-remove-on-a-macs-unified-memory.md) (2026-12-06)
+- [§859. The camera's number in a name](notes/859-the-cameras-number-in-a-name.md) (2026-12-11)
